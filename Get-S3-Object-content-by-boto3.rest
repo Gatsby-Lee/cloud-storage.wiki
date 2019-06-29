@@ -1,5 +1,5 @@
 
-..code-block:: python
+.. code-block:: python
 
     import io
     import boto3
