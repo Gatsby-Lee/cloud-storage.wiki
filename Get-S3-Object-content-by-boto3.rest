@@ -1,0 +1,10 @@
+
+..code-block:: python
+
+    import io
+    import boto3
+
+    client = boto3.client('s3')
+    with io.BytesIO() as bytes_buffer:
+        client.download_fileobj(Bucket=bucket_name, Key=object_key, Fileobj=bytes_buffer)
+        return bytes_buffer.getvalue()
